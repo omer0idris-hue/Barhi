@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omer ♡ Lujain · Valentine 2026</title>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Omer ♡ Lujain">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #1a1a2e 0%, #16213e 50%, #1a1a2e 100%);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: #fff;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 48px;
+            padding: 40px 30px;
+            box-shadow: 0 25px 50px -8px rgba(0, 0, 0, 0.6);
+            border: 1px solid rgba(255, 182, 193, 0.2);
+            position: relative;
+            z-index: 10;
+        }
+
+        .valentine-badge {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .valentine-badge span {
+            background: rgba(255, 182, 193, 0.2);
+            padding: 8px 24px;
+            border-radius: 100px;
+            font-size: 18px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #ffb6c1;
+            border: 1px solid #ffb6c1;
+            backdrop-filter: blur(4px);
+        }
+
+        .photo-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .photo-frame {
+            flex: 1 1 200px;
+            max-width: 220px;
+            aspect-ratio: 1/1;
+            border-radius: 24px;
+            background: linear-gradient(145deg, #ff9a9e, #fad0c4);
+            padding: 4px;
+            box-shadow: 0 15px 30px rgba(255, 120, 150, 0.3);
+        }
+
+        .photo {
+            width: 100%;
+            height: 100%;
+            border-radius: 22px;
+            background: #1e1e2e;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #ffb6c1;
+            text-align: center;
+            padding: 10px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="%23ffb6c1"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: 48px;
+        }
+
+        .counter-section {
+            text-align: center;
+            margin: 40px 0;
+            padding: 25px;
+            background: rgba(255, 192, 203, 0.1);
+            border-radius: 100px;
+            border: 1px dashed #ffb6c1;
+        }
+
+        .days-label {
+            font-size: 18px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #ffb6c1;
+        }
+
+        #dayCounter {
+            font-size: 72px;
+            font-weight: 800;
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4, #ffb6c1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+            margin: 10px 0;
+            text-shadow: 0 0 30px rgba(255, 150, 150, 0.5);
+        }
+
+        .message {
+            font-size: 20px;
+            margin: 40px 0;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 32px;
+            border-left: 4px solid #ff9a9e;
+        }
+
+        .message p {
+            margin-bottom: 20px;
+        }
+
+        .question-container {
+            text-align: center;
+            margin: 50px 0 20px;
+        }
+
+        .question {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            background: linear-gradient(45deg, #fff, #ffb6c1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 20px rgba(255, 182, 193, 0.5);
+        }
+
+        .button-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 20px 0 30px;
+            flex-wrap: wrap;
+        }
+
+        .valentine-btn {
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+            border: none;
+            padding: 20px 50px;
+            border-radius: 60px;
+            font-size: 32px;
+            font-weight: 700;
+            color: #1a1a2e;
+            cursor: pointer;
+            transition: 0.4s;
+            box-shadow: 0 10px 30px rgba(255, 120, 150, 0.4);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .valentine-btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 20px 40px rgba(255, 120, 150, 0.7);
+            border-color: white;
+        }
+
+        .response-message {
+            margin-top: 40px;
+            padding: 40px 35px;
+            background: rgba(255, 192, 203, 0.15);
+            border-radius: 32px;
+            border: 2px solid #ffb6c1;
+            display: none;
+            animation: fadeIn 1s;
+            text-align: center;
+        }
+
+        .response-message.show {
+            display: block;
+        }
+
+        .response-message h2 {
+            font-size: 36px;
+            margin-bottom: 25px;
+            color: #ffb6c1;
+        }
+
+        .response-message p {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .heart-shower {
+            font-size: 48px;
+            margin: 20px 0;
+            animation: pulse 2s infinite;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 40px;
+            font-size: 28px;
+            font-style: italic;
+            color: #ffb6c1;
+            border-top: 1px solid rgba(255, 182, 193, 0.3);
+            padding-top: 30px;
+        }
+
+        .date {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 20px;
+            font-size: 16px;
+        }
+
+        .heart {
+            color: #ffb6c1;
+            font-size: 24px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 25px 20px; }
+            #dayCounter { font-size: 52px; }
+            .question { font-size: 32px; }
+            .valentine-btn { font-size: 28px; padding: 15px 30px; }
+            .photo-frame { max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- VALENTINE'S BADGE -->
+        <div class="valentine-badge">
+            <span>❤️ FEBRUARY 14 · 2026 ❤️</span>
+        </div>
+
+        <!-- PHOTO GALLERY -->
+        <div class="photo-gallery">
+            <div class="photo-frame">
+                <div class="photo">
+                    <!-- REPLACE: Add your first photo here -->
+                    <!-- <img src="photo1.jpg" style="width:100%; height:100%; object-fit:cover; border-radius:22px;"> -->
+                    Omer & Lujain ♡
+                </div>
+            </div>
+            <div class="photo-frame">
+                <div class="photo">
+                    <!-- REPLACE: Add your second photo here -->
+                    Lujain's smile ✨
+                </div>
+            </div>
+            <div class="photo-frame">
+                <div class="photo">
+                    <!-- REPLACE: Add your third photo here -->
+                    225 days ♡
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY COUNTER -->
+        <div class="counter-section">
+            <span class="days-label">━━─ since day one ─━━</span>
+            <div id="dayCounter">225</div>
+            <span class="days-label">days of choosing you ♡</span>
+        </div>
+
+        <!-- LOVE LETTER -->
+        <div class="message">
+            <p style="font-size: 24px; margin-bottom: 25px;">My Lujain,</p>
+            
+            <p>Being with you feels like peace and excitement at the same time.</p>
+            <p>You're the calm in my chaos and the spark in my quiet days.</p>
+            
+            <p>I don't just like you for how you look.<br>
+            I love the way you think.<br>
+            The way you laugh.<br>
+            The way you make everything around you feel lighter.</p>
+            
+            <p>No matter how busy life gets,<br>
+            you're always the best part of my day.</p>
+            
+            <p>225 days ago I got lucky.<br>
+            Today I'm still choosing you.<br>
+            Tomorrow I'll choose you again.</p>
+            
+            <p style="font-size: 22px; font-style: italic;">And if I had to go back and do it all over?</p>
+            
+            <p style="font-size: 26px; font-weight: 600; color: #ffb6c1;">I'd find you faster.<br>
+            Just so I could love you longer.</p>
+        </div>
+
+        <!-- VALENTINE'S QUESTION -->
+        <div class="question-container">
+            <div class="question">
+                Will you be my Valentine?
+            </div>
+            <div style="font-size: 24px; margin-bottom: 20px; color: #ffb6c1;">
+                ── ✿ ──
+            </div>
+        </div>
+
+        <!-- VALENTINE BUTTONS -->
+        <div class="button-container">
+            <button id="yesBtn" class="valentine-btn">
+                <span>💘</span> YES
+            </button>
+            <button id="yeahBtn" class="valentine-btn">
+                <span>💝</span> YEAH
+            </button>
+        </div>
+
+        <!-- RESPONSE MESSAGE (hidden until button click) -->
+        <div id="responseMessage" class="response-message">
+            <h2>she said yes! 💌</h2>
+            <div class="heart-shower">
+                ❤️ ❤️ ❤️
+            </div>
+            <p style="font-size: 28px; color: #fff; font-weight: 600;">You just made this my best Valentine's Day ever.</p>
+            <p style="font-size: 22px;">Thank you for saying yes.</p>
+            <p style="font-size: 22px;">Thank you for 225 days.</p>
+            <p style="font-size: 22px;">Thank you for being you.</p>
+            <p style="font-size: 26px; font-weight: 600; color: #ffb6c1; margin: 30px 0 15px;">
+                Happy Valentine's Day, my Lujain.
+            </p>
+            <div class="heart-shower">
+                💕 💕 💕
+            </div>
+        </div>
+
+        <!-- SIGNATURE -->
+        <div class="signature">
+            Forever yours,<br>
+            Omer <span class="heart">❤️</span>
+        </div>
+        
+        <div class="date">
+            Valentine's Day · 02.14.2026
+        </div>
+    </div>
+
+    <script>
+        // LIVE DAY COUNTER
+        // IMPORTANT: Set your actual start date here (YYYY-MM-DD)
+        // Count back 225 days from today to find your start date
+        const startDate = new Date('2024-07-04'); // CHANGE THIS TO YOUR ACTUAL START DATE
+        
+        function updateDayCounter() {
+            const today = new Date();
+            const diffTime = today - startDate;
+            const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+            
+            document.getElementById('dayCounter').innerHTML = diffDays;
+        }
+
+        // Run immediately
+        updateDayCounter();
+
+        // VALENTINE BUTTONS
+        function showResponse() {
+            const response = document.getElementById('responseMessage');
+            response.classList.add('show');
+            
+            // Smooth scroll to response
+            response.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            
+            // Button click animation
+            const buttons = document.querySelectorAll('.valentine-btn');
+            buttons.forEach(btn => {
+                btn.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    btn.style.transform = 'scale(1)';
+                }, 200);
+            });
+
+            // Create celebration hearts
+            for (let i = 0; i < 15; i++) {
+                setTimeout(createHeart, i * 100);
+            }
+        }
+
+        // Add event listeners to both buttons
+        document.getElementById('yesBtn').addEventListener('click', showResponse);
+        document.getElementById('yeahBtn').addEventListener('click', showResponse);
+
+        // FLOATING HEARTS EFFECT
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = ['❤️', '💕', '💖', '💗', '💘', '💝'][Math.floor(Math.random() * 6)];
+            heart.style.position = 'fixed';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.bottom = '0';
+            heart.style.fontSize = (Math.random() * 30 + 25) + 'px';
+            heart.style.opacity = '0.6';
+            heart.style.animation = 'floatUp 6s ease-out';
+            heart.style.pointerEvents = 'none';
+            heart.style.zIndex = '9999';
+            document.body.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        // Add CSS for floating animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes floatUp {
+                0% { transform: translateY(0) rotate(0deg); opacity: 0.6; }
+                100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Create floating hearts every 2 seconds in background
+        setInterval(createHeart, 2500);
+    </script>
+
+    <!-- 
+    *********************************************************
+    *                    INSTRUCTIONS                       *
+    *********************************************************
+    
+    1. CHANGE THE START DATE:
+       - Line ~190: const startDate = new Date('2024-07-04');
+       - Count back 225 days from today to find your actual date
+    
+    2. ADD YOUR PHOTOS:
+       - Replace the placeholder divs with:
+         <img src="your-photo-filename.jpg" style="width:100%; height:100%; object-fit:cover; border-radius:22px;">
+       
+    3. UPLOAD TO GITHUB:
+       - Create repository: omerandlujain
+       - Upload this file as index.html
+       - Upload your photos to same folder
+       - Enable GitHub Pages
+    
+    4. CUSTOM DOMAIN (optional):
+       - Buy omerandlujain.com
+       - Add CNAME file with your domain
+    
+    *********************************************************
+    -->
+</body>
+</html>
